@@ -6,3 +6,5 @@ class ApiResponse {
         this.success = statueCode <400
     }
 }
+
+export {ApiResponse}
